@@ -1,0 +1,19 @@
+{
+  "name": "tolena-warden-agent",
+  "version": "1.0.0",
+  "description": "Tolena AI agent — Warden Protocol A2A server",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "tsx warden-server.ts",
+    "dev": "tsx watch warden-server.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.74.0",
+    "@wardenprotocol/agent-kit": "^0.3.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
